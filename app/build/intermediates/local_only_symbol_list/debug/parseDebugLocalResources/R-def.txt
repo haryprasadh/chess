@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+color primary
+color square_dark
+color square_light
+drawable ic_launcher_foreground
+string app_name
+style Theme.Chess

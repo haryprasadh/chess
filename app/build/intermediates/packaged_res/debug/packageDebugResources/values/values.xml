@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1E88E5</color>
+    <color name="square_dark">#B58863</color>
+    <color name="square_light">#F0D9B5</color>
+    <string name="app_name">Chess</string>
+    <style name="Theme.Chess" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#FF1A1A1A</item>
+        <item name="android:windowBackground">#FF1A1A1A</item>
+        <item name="android:colorPrimary">@color/primary</item>
+    </style>
+</resources>
