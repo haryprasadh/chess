@@ -1,0 +1,31 @@
+# Built outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+out/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local config (contains SDK path — machine-specific)
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Keystore / signing
+*.jks
+*.keystore
+*.p12
+
+# Kotlin
+**/*.kotlin_module
